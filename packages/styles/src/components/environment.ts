@@ -6,7 +6,7 @@ import { tv } from '../tv.js';
  * Spec: design-system/components/env-*.md, decisions.md §12
  *
  * Quiet environments, loud Production. The label is what tells environments apart; colour is a calm hint
- * (slate, teal, violet) and Production is a black bar with a yellow line: serious, not an error.
+ * (slate, teal, grey) and Production is a black bar with a yellow line: serious, not an error.
  */
 
 /** The environments, in DTAP order, shared by both frameworks. */

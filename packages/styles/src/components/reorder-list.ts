@@ -1,7 +1,7 @@
 import { tv } from '../tv.js';
 
 /**
- * Reorderable list: rows with a grip handle. A picked-up row (keyboard or pointer) is lifted: an indigo border and
+ * Reorderable list: rows with a grip handle. A picked-up row (keyboard or pointer) is lifted: a black border and
  * a shadow. No design yet: extrapolated from the card and the file row (#35).
  */
 export const reorderList = tv({

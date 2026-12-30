@@ -57,7 +57,7 @@ export const countBadge = tv({
     tone: {
       neutral: 'bg-subtle text-secondary',
       action: 'bg-action text-on-action',
-      error: 'bg-error-solid text-on-action',
+      error: 'bg-error-solid text-on-solid',
     },
   },
   defaultVariants: { tone: 'neutral' },

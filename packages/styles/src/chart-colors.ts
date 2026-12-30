@@ -21,7 +21,7 @@ export interface ChartColors {
 }
 
 /**
- * The same colours as plain values (`#4f46e5`) in the current theme, for libraries that draw on a canvas and do not know
+ * The same colours as plain values (`#17191d`) in the current theme, for libraries that draw on a canvas and do not know
  * CSS variables. Read them again when the theme changes (`useTheme`, `FfTheme`). Only in the browser.
  *
  * @param element An element in the chart's theme. Default: the page.

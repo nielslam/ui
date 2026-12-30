@@ -43,7 +43,7 @@ export const radio = tv({
   slots: {
     root: [root, label],
     input,
-    // Selected is a thick indigo ring: the white centre is the dot.
+    // Selected is a thick black ring: the white centre is the dot.
     box: [
       'size-choice shrink-0 rounded-full border-(length:--ff-border-choice) border-control bg-surface',
       'group-has-checked/choice:border-(length:--ff-radio-ring) group-has-checked/choice:border-action',

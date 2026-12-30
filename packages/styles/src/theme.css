@@ -165,6 +165,9 @@
   --text-color-muted: var(--ff-color-text-muted);
   --text-color-inverse: var(--ff-color-text-inverse);
   --text-color-on-action: var(--ff-color-text-onAction);
+  /* Text on the solid status colours (danger button, error badge): white in both themes, also now the action colour
+     is white in dark mode. */
+  --text-color-on-solid: var(--ff-color-neutral-0);
   --text-color-link: var(--ff-color-text-link);
   --text-color-nav-selected: var(--ff-color-nav-selected-fg);
   /* Text on the yellow brand colour: dark in both themes. */

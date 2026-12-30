@@ -2,7 +2,7 @@ import { tv } from '../tv.js';
 
 /**
  * Slider: one value, or a range with two thumbs, on a horizontal track. No design yet: extrapolated from the
- * form controls (#35). The thumb is a 16 px indigo circle; the filled part of the track is indigo.
+ * form controls (#35). The thumb is a 16 px black circle; the filled part of the track is black.
  * Positions come from `--ff-slider-start` and `--ff-slider-end` (0–100 %), set by the component.
  */
 export const slider = tv({

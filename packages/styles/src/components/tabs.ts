@@ -2,7 +2,7 @@ import { tv } from '../tv.js';
 
 /**
  * Tabs: switch between views of the same thing. No design yet: extrapolated from the page header
- * and the sidebar (selected = primary text with an indigo line). See #35.
+ * and the sidebar (selected = primary text with a black line). See #35.
  */
 export const tabs = tv({
   slots: {

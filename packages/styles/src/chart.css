@@ -8,26 +8,27 @@
  */
 :root,
 [data-theme='light'] {
-  --ff-color-chart-1: var(--ff-color-indigo-600);
+  --ff-color-chart-1: var(--ff-color-neutral-900);
   --ff-color-chart-2: #db2777;
   --ff-color-chart-3: var(--ff-color-info-600);
   --ff-color-chart-4: #4d7c0f;
-  --ff-color-chart-5: var(--ff-color-violet-600);
+  --ff-color-chart-5: #57534e;
   --ff-color-chart-6: var(--ff-color-teal-600);
   /* "Other", and what is only there for context. */
   --ff-color-chart-other: var(--ff-color-neutral-500);
-  --ff-color-chart-scale-1: var(--ff-color-indigo-400);
-  --ff-color-chart-scale-2: var(--ff-color-indigo-500);
-  --ff-color-chart-scale-3: var(--ff-color-indigo-600);
-  --ff-color-chart-scale-4: var(--ff-color-indigo-800);
+  --ff-color-chart-scale-1: var(--ff-color-neutral-400);
+  --ff-color-chart-scale-2: var(--ff-color-neutral-500);
+  --ff-color-chart-scale-3: var(--ff-color-neutral-700);
+  --ff-color-chart-scale-4: var(--ff-color-neutral-900);
 }
 
 [data-theme='dark'] {
-  --ff-color-chart-1: var(--ff-color-indigo-500);
+  --ff-color-chart-1: var(--ff-color-neutral-100);
   --ff-color-chart-3: var(--ff-color-info-500);
+  --ff-color-chart-5: var(--ff-color-neutral-300);
   /* Little is still closest to the background. */
-  --ff-color-chart-scale-1: var(--ff-color-indigo-700);
-  --ff-color-chart-scale-2: var(--ff-color-indigo-500);
-  --ff-color-chart-scale-3: var(--ff-color-indigo-400);
-  --ff-color-chart-scale-4: var(--ff-color-indigo-300);
+  --ff-color-chart-scale-1: var(--ff-color-neutral-700);
+  --ff-color-chart-scale-2: var(--ff-color-neutral-500);
+  --ff-color-chart-scale-3: var(--ff-color-neutral-300);
+  --ff-color-chart-scale-4: var(--ff-color-neutral-100);
 }

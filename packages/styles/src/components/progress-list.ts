@@ -54,7 +54,7 @@ export const stepper = tv({
       complete: { marker: 'border-transparent bg-action text-on-action', label: 'text-primary' },
       current: { marker: 'border-action bg-action-subtle text-link', label: 'text-body-strong text-primary' },
       upcoming: { marker: 'border-control bg-surface text-secondary', label: 'text-secondary' },
-      error: { marker: 'border-transparent bg-error-solid text-on-action', label: 'text-body-strong text-error' },
+      error: { marker: 'border-transparent bg-error-solid text-on-solid', label: 'text-body-strong text-error' },
     },
     /** A step that opens again on a click. */
     button: {

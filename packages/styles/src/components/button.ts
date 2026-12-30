@@ -23,7 +23,7 @@ export const button = tv({
       primary: 'bg-action text-on-action hover:bg-action-hover active:bg-action-pressed',
       secondary: 'border-strong bg-surface text-primary hover:bg-hover',
       ghost: 'bg-transparent text-link hover:bg-action-subtle',
-      danger: 'bg-error-solid text-on-action hover:bg-error-strong',
+      danger: 'bg-error-solid text-on-solid hover:bg-error-strong',
       'danger-outline': 'border-error bg-surface text-error hover:bg-error',
     },
     loading: {

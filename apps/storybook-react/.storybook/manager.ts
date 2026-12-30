@@ -9,11 +9,11 @@ addons.setConfig({
   theme: create({
     base: 'light',
     brandTitle:
-      '<span style="font: 600 18px Poppins, Inter, sans-serif; color: #17191D">Frank!Framework <span style="color: #4F46E5">UI</span></span>',
+      '<span style="font: 600 18px Poppins, Inter, sans-serif; color: #17191D">Frank!Framework <span style="color: #000000">UI</span></span>',
     brandUrl: 'https://github.com/frankframework/ui',
     brandTarget: '_blank',
-    colorPrimary: '#4F46E5',
-    colorSecondary: '#4F46E5',
+    colorPrimary: '#000000',
+    colorSecondary: '#000000',
     appBg: '#F8F9FA',
     appContentBg: '#FFFFFF',
     appPreviewBg: '#FFFFFF',
@@ -21,7 +21,7 @@ addons.setConfig({
     appBorderRadius: 6,
     barBg: '#FFFFFF',
     barTextColor: '#656B74',
-    barSelectedColor: '#4F46E5',
+    barSelectedColor: '#000000',
     barHoverColor: '#17191D',
     textColor: '#17191D',
     textMutedColor: '#656B74',

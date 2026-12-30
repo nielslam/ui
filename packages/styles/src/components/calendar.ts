@@ -3,7 +3,7 @@ import { numberField } from './number-field.js';
 
 /**
  * Calendar: a month of days to pick one from, with buttons to the previous and next month. No design yet:
- * extrapolated from the form controls (#35). The selected day is indigo, today is bold in the link colour.
+ * extrapolated from the form controls (#35). The selected day is black, today is bold in the link colour.
  */
 export const calendar = tv({
   slots: {

@@ -3,7 +3,7 @@ import { tv } from '../tv.js';
 /**
  * Tag group: tags that can be selected (filters) or removed (labels on an item). The tags look like the Tag
  * (design-system/components/tag.md), but are 24px high, the smallest target for a pointer (WCAG 2.5.8).
- * Selected: indigo, as the tag's indigo tone. No design for the interactive tag yet: extrapolated (#35).
+ * Selected: black, as the tag's indigo tone (now grey). No design for the interactive tag yet: extrapolated (#35).
  */
 export const tagGroup = tv({
   slots: {
